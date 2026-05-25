@@ -48,6 +48,7 @@ function App() {
     "🚀 AI healthcare startup idea launched.",
     "💡 Looking for React developer for hackathon.",
     "🔥 VisionX completed AI integration.",
+    "🤝 Collaboration workspace activated.",
   ])
 
   useEffect(() => {
