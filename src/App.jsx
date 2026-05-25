@@ -525,7 +525,7 @@ Suggest ideal hackathon teammates, role distribution, reason, and match score.
             <div className="result-box">
               Role: Student Innovator <br />
               Team: VisionX <br />
-              Project: VisionX Campus AI
+              Project: VisionX Campus AI Platform
             </div>
           </section>
         )}
