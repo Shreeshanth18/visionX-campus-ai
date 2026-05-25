@@ -299,7 +299,7 @@ Suggest ideal hackathon teammates, role distribution, reason, and match score.
 
             <section className="dashboard-grid">
               <div className="panel chart-panel">
-                <h3>Task Progress Analytics</h3>
+                <h3>Real-TimeTask Progress Analytics</h3>
 
                 <ResponsiveContainer width="100%" height={300}>
                   <PieChart>
@@ -314,7 +314,7 @@ Suggest ideal hackathon teammates, role distribution, reason, and match score.
               </div>
 
               <div className="panel chart-panel">
-                <h3>Feature Usage Overview</h3>
+                <h3>AI Feature Usage Overview</h3>
 
                 <ResponsiveContainer width="100%" height={300}>
                   <LineChart
