@@ -38,7 +38,7 @@ body {
   height: 500px;
   background: linear-gradient(135deg, #06b6d4, #9333ea);
   filter: blur(140px);
-  opacity: 0.3;
+  opacity: 0.4;
 }
 
 .auth-card {

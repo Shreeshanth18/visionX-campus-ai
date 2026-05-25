@@ -148,8 +148,8 @@ PDF Upload Summarizer
 Deployment to Cloud
 👨‍💻 Developed By
 
-Team VisionX
+Team visionX
 
-📜 License
+📜 license 
 
-This project is developed for educational and hackathon purposes.
+This project is only developed for educational and hackathon purposes.
