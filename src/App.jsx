@@ -268,7 +268,7 @@ Suggest ideal hackathon teammates, role distribution, reason, and match score.
                 </p>
 
                 <button onClick={() => setActivePage("AI Idea Generator")}>
-                  Generate AI Idea
+                  Generate Startup Idea
                 </button>
               </div>
 
@@ -410,7 +410,7 @@ Suggest ideal hackathon teammates, role distribution, reason, and match score.
               rows="8"
             ></textarea>
 
-            <button onClick={summarizeNotes}>Summarize Notes</button>
+            <button onClick={summarizeNotes}>Generate AI Summary</button>
 
             {summary && <div className="result-box">{summary}</div>}
           </section>
