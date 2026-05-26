@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import "./App.css"
+import "./app.css"
 import { generateAIResponse } from "./gemini"
 import { auth } from "./firebase"
 
